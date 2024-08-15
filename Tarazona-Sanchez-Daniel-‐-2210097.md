@@ -6,6 +6,7 @@ Mi nombre es Daniel Tarazona Sánchez, soy estudiante de Ingeniería de Sistemas
 
 ## Información Profesional
 https://www.linkedin.com/in/daniel-tarazona-s%C3%A1nchez-4b7354297/
+
 https://cert.efset.org/GqPhXV?cid=em100a
 
 ""
