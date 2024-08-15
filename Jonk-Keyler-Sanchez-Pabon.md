@@ -1,4 +1,4 @@
 # Acerca de mí
 
 Soy Keyler Sánchez, estudiante de sexto semestre del programa de ingeniería de sistemas de la Universidad Industrial de Santander.<br>
-Me especializo en el área de ciencias de datos e inteligencia artificial, entusiasta en descubrir y aprender cada día más nuevas tecnologías
+Desde temprana edad me ha apasionado la tecnología y el funcionamiento de los diferentes sistemas que rodean, a partir de allí, decidí estudiar algo relacionado con computación. En mi desarrollo actual de mis estudios me he empezado a especializar en el área de ciencias de datos e inteligencia artificial. En dichas áreas me apasiona el análisis de imágenes médicas y el procesamiento de lenguaje natural. Me considero un entusiasta en descubrir y aprender cada día más nuevas tecnologías 
