@@ -6,7 +6,7 @@ Mi nombre es Daniel Tarazona Sánchez, soy estudiante de Ingeniería de Sistemas
 
 "Oh ChatGPT, become my blade once more"
 
-## Contactos 
+## Información Profesional
 
 https://www.linkedin.com/in/daniel-tarazona-s%C3%A1nchez-4b7354297/
 
