@@ -2,4 +2,20 @@
 
 *Inserte imagen*
 
-Mi nombre es Cristian Solano, estudiante de Ingeniería de Sistemas de séptimo semestre de la Universidad Industrial de Santander. Nací en el 2004, en Zapatoca - Santander
+Mi nombre es Cristian Solano, soy estudiante de Ingeniería de Sistemas en séptimo semestre de la Universidad Industrial de Santander. Nací en 2004 en Zapatoca, Santander, donde me gradué del Instituto Técnico Santo Tomás, siendo reconocido como uno de los mejores graduados.
+
+Desde pequeño, he desarrollado una amplia gama de intereses, incluyendo el fútbol, el baloncesto, la lucha libre y los videojuegos. En mi tiempo libre, disfruto de ir al cine, practicar deportes, especialmente fútbol y baloncesto, y explorar diversos géneros musicales. También dedico tiempo a perfeccionar los lenguajes de programación que he aprendido en la universidad.
+
+Mi pasión por la tecnología y la programación surgió durante los últimos años de colegio, lo que me llevó a estudiar Ingeniería de Sistemas. A lo largo de mi carrera, he evolucionado desde querer ser un desarrollador de videojuegos hasta interesarme profundamente en la inteligencia artificial y la ciberseguridad.
+
+Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un título profesional. Estoy particularmente interesado en el machine learning, deep learning, y disfruto trabajando con lenguajes como Java, Python y SQL.
+
+_"The best way to predict the future is to invent it." - Alan Kay._
+
+
+# CONTACTOS 
+
+* Gmail: solanotorrescristian2004@gmail.com 
+* Correo Institucional: cristian2211906@correo.uis.edu.co
+* Linkedin: https://www.linkedin.com/in/cristian-alberto-solano-torres-b19580313/
+* Instagram: https://www.instagram.com/aciinrst07/
