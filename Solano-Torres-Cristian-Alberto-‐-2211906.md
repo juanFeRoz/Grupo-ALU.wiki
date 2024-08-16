@@ -18,4 +18,5 @@ _"The best way to predict the future is to invent it." - Alan Kay._
 * Gmail: solanotorrescristian2004@gmail.com 
 * Linkedin: https://www.linkedin.com/in/cristian-alberto-solano-torres-b19580313/
 * Instagram: https://www.instagram.com/aciinrst07/
+* Facebook: https://www.facebook.com/cristianalberto.solano.7/
 * Nivel: Séptimo Semestre
