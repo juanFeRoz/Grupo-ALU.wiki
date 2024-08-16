@@ -13,7 +13,7 @@ Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un títu
 _"The best way to predict the future is to invent it." - Alan Kay._
 
 
-#  Información Profesional
+##  Información Profesional
 
 * Gmail: solanotorrescristian2004@gmail.com 
 * Linkedin: https://www.linkedin.com/in/cristian-alberto-solano-torres-b19580313/
