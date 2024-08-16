@@ -7,5 +7,5 @@ En mis tiempos, fuera de lo académico, los dedico al atletismo donde tengo una 
 
 "_Go hard or suffer for the rest of your life_"
 ***
-# Información Profesional
+## Información Profesional
 www.linkedin.com/in/keyler-sanchez-4ba1ab1a6
