@@ -1,4 +1,4 @@
-# Acerca de mi
+# Acerca de mí
 
 *Inserte imagen*
 
@@ -13,7 +13,7 @@ Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un títu
 _"The best way to predict the future is to invent it." - Alan Kay._
 
 
-# CONTACTOS 
+# Contactos 
 
 * Gmail: solanotorrescristian2004@gmail.com 
 * Correo Institucional: cristian2211906@correo.uis.edu.co
