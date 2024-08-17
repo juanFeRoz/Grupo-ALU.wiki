@@ -10,7 +10,6 @@ Mi pasión por la tecnología y la programación surgió durante los últimos a�
 
 Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un título profesional. Estoy particularmente interesado en el machine learning, deep learning, y disfruto trabajando con lenguajes como Java, Python y SQL.
 
-“A systems engineer not only builds technology but transforms ideas into solutions that impact the future.”
 
 ##  Información Profesional
 
@@ -19,3 +18,4 @@ Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un títu
 * Instagram: https://www.instagram.com/aciinrst07/
 * Facebook: https://www.facebook.com/cristianalberto.solano.7/
 * Nivel: Séptimo Semestre
+* **"Apasionado por la IA y la ciberseguridad, construyendo el futuro de la tecnología."**
