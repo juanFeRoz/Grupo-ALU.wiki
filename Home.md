@@ -1,3 +1,20 @@
 # GRUPO-ALU
 
 Welcome to the Grupo-ALU wiki!
+
+## INTEGRANTES
+
+### Rojas De La Hoz Juan Felipe
+[Biografía](https://github.com/juanFeRoz/Grupo-ALU/wiki/Rojas-De-La-Hoz-Juan-Felipe-%E2%80%90-2220070)
+
+### Sanchez Pabon Jonk Keyler
+[Biografía](https://github.com/juanFeRoz/Grupo-ALU/wiki/Sanchez-Pabon-Jonk-Keyler)
+
+### Solano Torres Cristian Alberto
+[Biografía](https://github.com/juanFeRoz/Grupo-ALU/wiki/Solano-Torres-Cristian-Alberto-%E2%80%90-2211906)
+
+### Tarazona Sanchez Daniel
+[Biografía](https://github.com/juanFeRoz/Grupo-ALU/wiki/Tarazona-Sanchez-Daniel-%E2%80%90-2210097)
+
+### Toloza Parada Juan David
+[Biografía](https://github.com/juanFeRoz/Grupo-ALU/wiki/Toloza-Parada-Juan-David-%E2%80%90-2221067)
