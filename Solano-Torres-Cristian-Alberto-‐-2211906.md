@@ -13,9 +13,9 @@ Aspiro a ser un gran ingeniero, con metas que van más allá de obtener un títu
 
 ##  Información Profesional
 
-* Gmail: solanotorrescristian2004@gmail.com 
-* Linkedin: https://www.linkedin.com/in/cristian-alberto-solano-torres-b19580313/
-* Instagram: https://www.instagram.com/aciinrst07/
-* Facebook: https://www.facebook.com/cristianalberto.solano.7/
+* [Gmail](solanotorrescristian2004@gmail.com )
+* [Linkedin](https://www.linkedin.com/in/cristian-alberto-solano-torres-b19580313/)
+* [Instagram]( https://www.instagram.com/aciinrst07/)
+* [Facebook]( https://www.facebook.com/cristianalberto.solano.7/)
 * Nivel: Séptimo Semestre
 * **"Apasionado por la IA y la ciberseguridad, construyendo el futuro de la tecnología."**
