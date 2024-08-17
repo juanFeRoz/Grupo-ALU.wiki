@@ -1,6 +1,6 @@
 # Acerca de mí
 
-*Inserte imagen*
+
 
 Mi nombre es Cristian Solano, estoy estudiando Ingeniería de Sistemas en la Universidad Industrial de Santander. Nací en 2004 en Zapatoca, Santander, donde me gradué del Instituto Técnico Santo Tomás, siendo reconocido como uno de los mejores graduados.
 
