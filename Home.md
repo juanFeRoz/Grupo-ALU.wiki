@@ -14,6 +14,10 @@ Welcome to the Grupo-ALU wiki!
 
 * [Toloza Parada Juan David](https://github.com/juanFeRoz/Grupo-ALU/wiki/Toloza-Parada-Juan-David-%E2%80%90-2221067)
 
-## PRACTICAS
+## PRÁCTICAS
+|Práctica|Explicación|
+|-|-|
+
+
 
 ## PROYECTO FINAL
