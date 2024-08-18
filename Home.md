@@ -16,7 +16,7 @@ Welcome to the Grupo-ALU wiki!
 
 ## PRÁCTICAS
 |Práctica|Explicación|
-|-|-|
+|[Practicas/Practica1](https://github.com/juanFeRoz/Grupo-ALU/tree/899d6fc175ba45e04fab7bdcbd58acc23f90311d/Practicas/Practica1)|-|
 
 
 
