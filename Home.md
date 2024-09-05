@@ -17,7 +17,7 @@ Welcome to the Grupo-ALU wiki!
 ## PRÁCTICAS
 |Práctica|Explicación|Preguntas Adicionales|
 |--------|-----------|--------|
-|[Practicas/Practica1](https://github.com/juanFeRoz/Grupo-ALU/tree/main/Practicas/Practica1)|[Practicas/Practica1/README.md](https://github.com/juanFeRoz/Grupo-ALU/blob/98462a274245e6d5276c76c2091fcca951f897e0/Practicas/Practica1/README.md)|[Practicas/Preguntas Adicionales/Practica 1](https://github.com/juanFeRoz/Grupo-ALU/tree/main/Practicas/Practica1)|
+|[Practicas/Practica1](https://github.com/juanFeRoz/Grupo-ALU/tree/main/Practicas/Practica1)|[Practicas/Practica1/README.md](https://github.com/juanFeRoz/Grupo-ALU/blob/98462a274245e6d5276c76c2091fcca951f897e0/Practicas/Practica1/README.md)|[Practicas/Preguntas Adicionales/Practica 1](https://github.com/juanFeRoz/Grupo-ALU/blob/main/Practicas/Preguntas%20Adicionales/Practica%201_Preguntas_adicionales.md)|
 
 
 
